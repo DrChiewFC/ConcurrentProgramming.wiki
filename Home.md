@@ -32,8 +32,10 @@ Week 14 - Submission of project.
 **18/5/2020** - Implement locking technique in Thread class (Abdul Bari)
 
 Issues and Solution
+
 I : 
 * Not familiar with GUI development.
 * 
 S : 
 *Learn from tutorial videos in Youtube.
+*
