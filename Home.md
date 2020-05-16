@@ -15,3 +15,4 @@ We have distributed the work among 5 group members. The details of delegation of
 * Fatin Nabila - To create the related class for the system.
 * Fatin Qistina - To set the conditions and limitations of the system.
 
+**13/5/2020** - Related class creation (Fatin Nabila)
