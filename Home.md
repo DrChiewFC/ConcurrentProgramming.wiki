@@ -33,9 +33,9 @@ Week 14 - Submission of project.
 
 Issues and Solution
 
-I : 
+Issue : 
 * Not familiar with GUI development.
 * 
-S : 
+Solutions : 
 *Learn from tutorial videos in Youtube.
 *
