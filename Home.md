@@ -12,7 +12,26 @@ We have distributed the work among 5 group members. The details of delegation of
 * A'qilah - To create the GUI for the system.
 * Amirah Fathiah - To create the GUI for the system.
 * Abdul Bari - To code for the game.
-* Fatin Nabila - To create the related class for the system.
-* Fatin Qistina - To set the conditions and limitations of the system.
+* Fatin Nabila - To code for the game.
+* Fatin Qistina -  To code for the game.
+
+Project Planning
+
+Week 7 - Receive project, distribute task among group members, create github organization and repository.
+Week 8 - Create basic function of the game.
+Week 9 - Implement related concurrency technique.
+Week 10 - Implement related concurrency technique.
+Week 11 - Integrate GUI with system coding.
+Week 12 - Prepare documentation.
+Week 13 - Finalize system.
+Week 14 - Submission of project.
 
 **13/5/2020** - Related class creation (Fatin Nabila)
+**16/5/2020** - Created Thread class for edge generation (Fatin Qistina)
+**17/5/2020** - Created GUI for input prompt (Amirah & Aqilah)
+**18/5/2020** - Implement locking technique in Thread class (Abdul Bari)
+
+Issues and Solution
+I : * Not familiar with GUI development.
+    * 
+S : Learn from tutorial videos in Youtube.
