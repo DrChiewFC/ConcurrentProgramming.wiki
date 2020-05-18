@@ -37,13 +37,6 @@ Week 13 - Finalize system.
 Week 14 - Submission of project.
 
 ## Contribution
-**13/5/2020** - Related class creation (Fatin Nabila)
-
-**16/5/2020** - Created Thread class for edge generation (Fatin Qistina)
-
-**17/5/2020** - Created GUI for input prompt (Amirah & Aqilah)
-
-**18/5/2020** - Implement locking technique in Thread class (Abdul Bari)
 
 ## Selection of Development Tool
 
@@ -52,8 +45,6 @@ Week 14 - Submission of project.
 ## Issues and Solution
 
 Issue : 
-* Not familiar with GUI development.
 * 
 Solutions : 
-* Learn from tutorial videos in Youtube.
 *
