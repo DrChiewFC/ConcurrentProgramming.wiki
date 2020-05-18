@@ -1,9 +1,9 @@
 ## Group members' details :
-*A'qilah binti Mohamed Basri - 17082272/1
-*Amirah Fathiah binti Abdullah - 17131671/2
-*Fatin Qistina binti Nahar - 17126915/1 
-*Fatin Nabila binti Mohd Fadli- 17100907/1 
-*Abdul Bari bin Mohd Niza - 17133878/1 
+* A'qilah binti Mohamed Basri - 17082272/1
+* Amirah Fathiah binti Abdullah - 17131671/2
+* Fatin Qistina binti Nahar - 17126915/1 
+* Fatin Nabila binti Mohd Fadli- 17100907/1 
+* Abdul Bari bin Mohd Niza - 17133878/1 
 
 ## Responsibility
 We have broke down the project into two main sections - Coding for the Game and User Interface Creation.
