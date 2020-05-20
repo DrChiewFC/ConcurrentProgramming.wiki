@@ -64,6 +64,7 @@ Week 9 - Implemented related concurrency technique.
 Issue : 
 * Not familiar with GUI development.
 * Cannot access Points value from other classes.
+
 Solutions : 
 * Learn from tutorial videos in Youtube.
 * Declare Points value in thread class.
