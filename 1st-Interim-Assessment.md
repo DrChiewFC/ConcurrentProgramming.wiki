@@ -46,14 +46,27 @@ Week 14 - Submission of project.
 **18/5/2020** - Implement locking technique in Thread class (Abdul Bari)
 
 ## Selection of Development Tool
+Programming Language : Java
+GUI : JavaFX
+Collaboration tool : Github
 
 ## Progress of Project
+Week 7 - Received project, distributed task among group members, created github organization and repository.
+
+Week 8 - Created basic function of the game.
+
+Week 9 - Implemented related concurrency technique.
+
+## Program Design
 
 ## Issues and Solution
 
 Issue : 
 * Not familiar with GUI development.
-* 
+* Cannot access Points value from other classes.
 Solutions : 
 * Learn from tutorial videos in Youtube.
-*
+* Declare Points value in thread class.
+
+## Demonstration Video
+
