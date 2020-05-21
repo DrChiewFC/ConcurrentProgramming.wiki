@@ -60,6 +60,7 @@ Week 9 - Implemented related concurrency technique.
 ## Program Design
 
 * Pseudocode Game
+
 _Input number of points_
 _Input thread number_
 _While thread number > number of points_
