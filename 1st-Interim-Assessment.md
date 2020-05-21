@@ -37,13 +37,15 @@ Week 13 - Finalize system.
 Week 14 - Submission of project.
 
 ## Contribution
-**13/5/2020** - Related class creation (Fatin Nabila)
+**13/5/2020** - Created Driver class and Points class (Fatin Nabila)
 
 **16/5/2020** - Created Thread class for edge generation (Fatin Qistina)
 
 **17/5/2020** - Created GUI for input prompt (Amirah & Aqilah)
 
 **18/5/2020** - Implement locking technique in Thread class (Abdul Bari)
+
+**20/5/2020** - Modify the algorithm to generate random points (Fatin Nabila & Fatin Qistina)
 
 ## Selection of Development Tool
 Programming Language : Java
