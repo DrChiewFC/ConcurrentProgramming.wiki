@@ -169,7 +169,8 @@ _Declare run method_
 
 
 **Flowchart**
-![](https://drive.google.com/file/d/1qwt-M6ugYYnEN4zeH-XSPzD1_cCi6Qr4/view?usp=sharing)
+
+[Link to flowchart](https://drive.google.com/file/d/1qwt-M6ugYYnEN4zeH-XSPzD1_cCi6Qr4/view?usp=sharing)
 
 ## Issues and Solution
 
