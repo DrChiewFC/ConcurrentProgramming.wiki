@@ -59,7 +59,7 @@ Week 9 - Implemented related concurrency technique.
 
 ## Program Design
 
-* Pseudocode Game
+*** Pseudocode Game**
 
 _Input number of points_
 
@@ -90,7 +90,7 @@ _While i<t_
 _Endwhile_
 
 
-* Pseudocode Points Class
+*** Pseudocode Points Class**
 
 _Create float arraylist for xPoint and yPoint_
 
@@ -125,7 +125,7 @@ _Declare getxpoint and getypoint method with passed index variable_
 		Return xPoint and yPoint at index index
 
 
-* Pseudocode CreateThread class
+*** Pseudocode CreateThread class**
 
 _Implements Runnable in CreateThread class_
 
