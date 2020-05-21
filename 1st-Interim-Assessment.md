@@ -47,7 +47,9 @@ Week 14 - Submission of project.
 
 ## Selection of Development Tool
 Programming Language : Java
+
 GUI : JavaFX
+
 Collaboration tool : Github
 
 ## Progress of Project
@@ -183,4 +185,4 @@ Solutions :
 * Declare Points value in thread class.
 
 ## Demonstration Video
-
+[Link to demonstration video](https://drive.google.com/open?id=1vyLpwghDUfMcjnsZoMQcrk15N33BT-X2)
