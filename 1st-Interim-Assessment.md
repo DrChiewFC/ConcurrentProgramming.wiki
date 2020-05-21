@@ -67,9 +67,9 @@ _Input thread number_
 
 _While thread number > number of points_
 
-	_Output warning_
+	Output warning
 
-	_Input thread number_
+	Input thread number
 
 _Endwhile_
 
@@ -83,9 +83,9 @@ _Declare executors_
 
 _While i<t_
 
-	_Declare CreateThread class_
+	Declare CreateThread class
 
-	_Execute thread_
+	Execute thread
 
 _Endwhile_
 
@@ -100,29 +100,29 @@ _Create constructor(s)_
 
 _Declare generateRandomPoints method with passed n variable_
 
-	_Create an instance of random class_
+	Create an instance of random class
 
-	_Initialize i to zero_
+	Initialize i to zero
 
-	_While i<n_
+	While i<n
 
-		_Randomly add float points to xPoints and yPoints_
+		Randomly add float points to xPoints and yPoints
 
-		_Initialize j to zero_
+		Initialize j to zero
 
-		_While j<i_
+		While j<i
 
-			_While xPoint and yPoint is not unique_
+			While xPoint and yPoint is not unique
 
-				_Set new float points_
+				Set new float points
 
-		_Print xPoint and yPoint_
+		Print xPoint and yPoint
 
 _Declare getxpoint and getypoint method with passed index variable_
 
-	_Create synchronized_
+	Create synchronized
 
-		_Return xPoint and yPoint at index index_
+		Return xPoint and yPoint at index index
 
 
 * Pseudocode CreateThread class
@@ -141,31 +141,31 @@ _Create an instance of random class_
 
 _Declare class constructor_
 
-	_Assign pass parameter to local variable_
+	Assign pass parameter to local variable
 
 _Declare setNode method_
 
-	_Assign pass parameter to local variable_
+	Assign pass parameter to local variable
 
 _Declare setPoint method_
 
-	_Call points.generateRandomPoints class_
+	Call points.generateRandomPoints class
 
 _Declare setPoints method_
 
-	_Assign random integer to variable point1 and point2_
+	Assign random integer to variable point1 and point2
 
-	_Assign selectedpoint array to points x and y_
+	Assign selectedpoint array to points x and y
 
 _Declare run method_
 
-	_Put thread to sleep for 300 m.s_
+	Put thread to sleep for 300 m.s
 
-	_Call setPoints method_
+	Call setPoints method
 
-	_Print coordinate of thread_
+	Print coordinate of thread
 
-	_Put thread to sleep for 300 m.s_
+	Put thread to sleep for 300 m.s
 
 
 ## Issues and Solution
