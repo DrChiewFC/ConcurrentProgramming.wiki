@@ -43,6 +43,7 @@ Week 14 - Submission of project.
 ## Contribution
 
 **11/6/2020**
+
 A'qilah - Modify the resource to be shared between threads.
 
 Abdul Bari - Implement restriction according to duration.
@@ -77,6 +78,7 @@ Week 12 - Modify the code from 1st Interim Assessment to meet the assignment req
 
 Issue : 
 * Visualization of program.
+
 Solutions : 
 * Cannot find suitable mechanism to represent program visually.
 
