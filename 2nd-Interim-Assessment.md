@@ -24,6 +24,9 @@ Changes in responsibilities for 2nd Interim Assessment:
 * Fatin Qistina -  To code for the game.
 
 ## Project Planning
+
+Changes in Planning : 
+
 Week 7 - Receive project, distribute task among group members, create github organization and repository.
 
 Week 8 - Create basic function of the game.
@@ -32,11 +35,11 @@ Week 9 - Implement related concurrency technique.
 
 Week 10 - Implement related concurrency technique.
 
-Week 11 - Integrate GUI with system coding.
+Week 11 - Implement related locking technique.
 
-Week 12 - Prepare documentation.
+Week 12 - Implement restrictions for the system.
 
-Week 13 - Finalize system.
+Week 13 - Finalize system, integrate system with UI, prepare for documentation.
 
 Week 14 - Submission of project.
 
@@ -54,7 +57,7 @@ Fatin Nabila - Implement restriction for 20 attempts.
 
 Fatin Qistina - Modify the setPoints method to assign points for thread.
 
-Notes : We did the code together simultaneously and one person commit the changes.
+Notes : We discuss and code together simultaneously and one person commit the changes.
 
 ## Selection of Development Tool
 
