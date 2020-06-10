@@ -6,15 +6,19 @@
 * Abdul Bari bin Mohd Niza - 17133878/1 
 
 ## Responsibility
-We have broke down the project into two main sections - Coding for the Game and User Interface Creation.
-
-For the first section, members involved will code most of the part of the system following the requirements of the assignment. The code will apply the concepts learnt in Concurrent Programming class (concurrency, lock, wait, etc.).
-
-For the second section, members involved will create the GUI to illustrate the functionality and output of the system. The members involved will also help the members in the first section in areas applicable.
+Original responsibilities:
 
 We have distributed the work among 5 group members. The details of delegation of task are as follow:
 * A'qilah - To create the GUI for the system.
 * Amirah Fathiah - To create the GUI for the system.
+* Abdul Bari - To code for the game.
+* Fatin Nabila - To code for the game.
+* Fatin Qistina -  To code for the game.
+
+Changes in responsibilities for 2nd Interim Assessment:
+
+* A'qilah - To code for the game.
+* Amirah Fathiah - To code for the game.
 * Abdul Bari - To code for the game.
 * Fatin Nabila - To code for the game.
 * Fatin Qistina -  To code for the game.
@@ -38,13 +42,38 @@ Week 14 - Submission of project.
 
 ## Contribution
 
+**11/6/2020**
+A'qilah - Modify the resource to be shared between threads.
+Abdul Bari - Implement restriction according to duration.
+Amirah - Modify synchronization implementation when accessing points.
+Fatin Nabila - Implement restriction for 20 attempts.
+Fatin Qistina - Modify the setPoints method to assign points for thread.
+
+Notes : We did the code together simultaneously and one person commit the changes.
+
 ## Selection of Development Tool
 
+Programming Language : Java
+
+GUI : JavaFX
+
+Collaboration tool : Github
+
 ## Progress of Project
+
+Week 10 - No progress.
+
+Week 11 - No progress.
+
+Week 12 - Modify the code from 1st Interim Assessment to meet the assignment requirements.
+
+## Program Design
 
 ## Issues and Solution
 
 Issue : 
-* 
+* Visualization of program.
 Solutions : 
-*
+* Cannot find suitable mechanism to represent program visually.
+
+## Demonstration Video
