@@ -76,7 +76,17 @@ Week 11 - No progress.
 Week 12 - Modify the code from 1st Interim Assessment to meet the assignment requirements.
 
 ## Program Design
-https://drive.google.com/file/d/1ORSAc6MQBOUjXZuFqGly6aib5Wfxi6P4/view?usp=sharing
+
+
+**Pseudocode Game**
+
+**Pseudocode Points Class**
+
+**Pseudocode CreateThread class**
+
+**Flowchart**
+[Link to flowchart] (https://drive.google.com/file/d/1ORSAc6MQBOUjXZuFqGly6aib5Wfxi6P4/view?usp=sharing)
+
 ## Issues and Solution
 
 Issue : 
@@ -86,3 +96,4 @@ Solutions :
 * Cannot find suitable mechanism to represent program visually.
 
 ## Demonstration Video
+[Link to demonstration video]
