@@ -79,13 +79,194 @@ Week 12 - Modified the code from 1st Interim Assessment to meet the assignment r
 ## Program Design
 
 
-**Pseudocode Game**
+### Pseudocode for Game class (driver class)
 
-**Pseudocode Points Class**
+_Input number of points_
 
-**Pseudocode CreateThread class**
+_Input thread number_
 
-**Flowchart**
+_While thread number > number of points_
+
+	Output warning
+
+	Input thread number
+
+_Endwhile_
+
+_Input duration for the program_
+
+_Declare new Points class_
+
+_Call points.generateRandomPoints method_
+
+_Declare new fixed thread pool_
+
+_Declare new Stopwatch class_
+
+_Start stopwatch_
+
+_While timetaken <= m && i<t_
+
+	Declare Thread class
+
+	Execute thread
+
+_Endwhile_	
+
+_Print total time taken_
+
+_Execute shutdown thread_
+
+
+
+### Pseudocode for Points Class
+
+_Create float arraylist for xPoint, yPoint and isTaken_
+
+_Create int edge_
+
+_Create new lock object_
+
+_Create constructor(s)_
+
+_Declare generateRandomPoints method with passed n variable_
+
+_Create an instance of random class_
+
+	For int i=0, i<n, i++
+		Generate random xPoint
+		Generate random yPoint
+		For int i=0, i<n, i++
+			While xPoint of the index not unique
+				Generate new random xPoint
+			While yPoint of the index not unique
+				Generate new random yPoint
+			Endwhile 
+
+_Print list of points_
+
+_Declare synchronized getxpoint method with passed index variable_
+
+	If index not taken
+		Set index to taken
+	Return xPoint at index
+
+_Declare synchronized getxpoint method with passed index variable_
+       
+        Return yPoint at index 
+
+
+
+### Pseudocode CreateThread class
+
+_Implements Runnable in CreateThread class_
+
+_Initialize points class_
+
+_Declare integer n, point1, point2_
+
+_Declare float array selectedPoint1[2], selectedPoint2[2]_
+
+_Declare float arraylist xPoint, yPoint_
+
+_Create an instance of random class_
+
+_Declare class constructor_
+
+	Assign pass parameter to local variable
+
+_Declare setPoint method_
+
+	Call points.generateRandomPoints class
+
+_Declare setPoints method_
+
+	Assign random integer to variable point1 and point2
+
+	Check if point1 is taken
+	If taken, generate new index for coordinate 1
+
+    	check if point2 is taken
+	if taken, generate new index for coordinate 2
+
+	Assign selectedpoint array to points x and y
+
+_Declare run method_
+
+	Call setPoints method
+
+	Print thread name and coordinate of thread
+              Print is taken status of points
+
+	Put thread to sleep for 300 m.s
+
+### Pseudocode for Thread class
+
+_Declare int attempt1, attempt2, exit1, exit2, n, point1, point2 and initialize to 0_
+
+_Declare selectedpoint1, selectedpoint2, xPoint and yPoint arraylist_
+
+_Initialize Points class_
+
+_Create an instance of random class_
+
+_Declare class constructor_
+
+	Assign passed parameter to local variable
+
+_Declare setPoints method_
+
+	Generate random index for point1 and point2
+	While point1 is taken && attempt1<20
+		Generate new random index for point1
+		Increase attempt1
+	Endwhile 
+	If attempt1 == 20
+		Set null to selectedPoint1  
+	Else 
+		Increase attempt1
+		Set xPoint and yPoint to selectedPoint1
+	Initialize exit1 to 1
+
+	While point2 is taken && attempt2<20
+		Generate new random index for point2
+		Increase attempt2
+	Endwhile 
+	If attempt2 == 20
+		Set null to selectedPoint2  
+	Else 
+		Increase attempt2
+		Set xPoint and yPoint to selectedPoint2
+	Initialize exit2 to 1
+
+_Declare run method_
+
+	While exit1 and 2 == 0
+		Call setPoints method
+		Print thread name, selectedPoint1 for coordinate 1, selectedPoint2 for coordinate 2,
+		number of attempt 1 and 2
+
+
+
+### Pseudocode for Stopwatch class
+
+_Declare static long startTime and finishTime_
+
+_Declare start method_
+
+	Initialize startTime to nanoTime
+
+_Declare finish method_
+
+	Initialize finishTime to nanoTime
+
+_Declare timeTaken method_
+
+	Call finish method
+              Convert finishTime – startTime to second and return
+
+
+### Flowchart
 
 [Link to Flowchart](https://drive.google.com/file/d/1ORSAc6MQBOUjXZuFqGly6aib5Wfxi6P4/view?usp=sharing)
 
