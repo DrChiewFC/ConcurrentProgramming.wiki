@@ -69,11 +69,12 @@ Collaboration tool : Github
 
 ## Progress of Project
 
-Week 10 - No progress.
+Week 10 - Created GUI for input from user section.
 
-Week 11 - No progress.
+Week 11 - Revised and modified the code from 1st Interim Assessment by implementing related locking technique.
 
-Week 12 - Modify the code from 1st Interim Assessment to meet the assignment requirements.
+Week 12 - Modified the code from 1st Interim Assessment to meet the assignment requirements and tried to integrate with 
+          UI.
 
 ## Program Design
 
@@ -92,9 +93,11 @@ Week 12 - Modify the code from 1st Interim Assessment to meet the assignment req
 
 Issue : 
 * Visualization of program.
+* Integration of modified code with GUI.
 
 Solutions : 
 * Cannot find suitable mechanism to represent program visually.
+* Learn from more resources i.e.Youtube Videos, JavaFX Tutorial from reliable websites.
 
 ## Demonstration Video
 Link to demonstration video
