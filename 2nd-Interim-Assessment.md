@@ -273,11 +273,11 @@ _Declare timeTaken method_
 ## Issues and Solution
 
 Issue : 
-* Visualization of program.
+* Cannot find suitable mechanism to represent program visually.
 * Integration of modified code with GUI.
 
 Solutions : 
-* Cannot find suitable mechanism to represent program visually.
+* Finding resources on GUI development using Java
 * Learn from more resources i.e.Youtube Videos, JavaFX Tutorial from reliable websites.
 
 ## Demonstration Video
