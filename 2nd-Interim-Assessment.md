@@ -85,7 +85,7 @@ Week 12 - Modify the code from 1st Interim Assessment to meet the assignment req
 **Pseudocode CreateThread class**
 
 **Flowchart**
-[Link to flowchart] (https://drive.google.com/file/d/1ORSAc6MQBOUjXZuFqGly6aib5Wfxi6P4/view?usp=sharing)
+[Link to Flowchart](https://drive.google.com/file/d/1ORSAc6MQBOUjXZuFqGly6aib5Wfxi6P4/view?usp=sharing)
 
 ## Issues and Solution
 
@@ -96,4 +96,4 @@ Solutions :
 * Cannot find suitable mechanism to represent program visually.
 
 ## Demonstration Video
-[Link to demonstration video]
+Link to demonstration video
