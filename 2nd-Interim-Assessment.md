@@ -45,17 +45,17 @@ Week 14 - Submission of project.
 
 ## Contribution
 
-**11/6/2020**
-
 A'qilah - Modify the resource to be shared between threads.
 
-Abdul Bari - Implement restriction according to duration.
+Abdul Bari - Modify the setPoints method to assign points for thread.
 
-Amirah - Modify synchronization implementation when accessing points.
+Amirah - Created the GUI for input.
 
-Fatin Nabila - Implement restriction for 20 attempts.
+Fatin Nabila, Fatin Qistina -
 
-Fatin Qistina - Modify the setPoints method to assign points for thread.
+- Modify synchronization implementation when accessing points
+
+- Implement restriction of the systems (Number of attempts and duration).
 
 Notes : We discuss and code together simultaneously and one person commit the changes.
 
