@@ -15,7 +15,7 @@ We have distributed the work among 5 group members. The details of delegation of
 * Fatin Nabila - To code for the game.
 * Fatin Qistina -  To code for the game.
 
-Changes in responsibilities for 2nd Interim Assessment:
+Changes in responsibilities for 2nd Interim Assessment and Final Assessment:
 
 * A'qilah - To code for the game.
 * Amirah Fathiah - To code for the game.
@@ -45,17 +45,16 @@ Week 14 - Submission of project.
 
 ## Contribution
 
-A'qilah - Modify the resource to be shared between threads.
+A'qilah, Amirah 
 
-Abdul Bari - Modify the setPoints method to assign points for thread.
+-Created GUI for print coordinates
+-Integrated GUI with modified codes
 
-Amirah - Created the GUI for input.
 
-Fatin Nabila, Fatin Qistina -
+Fatin Nabila, Fatin Qistina, Abdul Bari
 
-- Modify synchronization implementation when accessing points
-
-- Implement restriction of the systems (Number of attempts and duration).
+-Implement restriction of the systems (Number of attempts and duration).
+-Integrated GUI with modified codes
 
 Notes : We discuss and code together simultaneously and one person commit the changes.
 
@@ -75,6 +74,10 @@ Week 11 - Revised and modified the code from 1st Interim Assessment by implement
 
 Week 12 - Modified the code from 1st Interim Assessment to meet the assignment requirements and tried to integrate with 
           UI.
+
+Week 13-  Modified the code to fulfill the system restrictions .
+
+Week 14-  Integrated with UI and converted into JAR file for submission.
 
 ## Program Design
 
@@ -273,7 +276,6 @@ _Declare timeTaken method_
 ## Issues and Solution
 
 Issue : 
-* Cannot find suitable mechanism to represent program visually.
 * Integration of modified code with GUI.
 
 Solutions : 
@@ -281,7 +283,3 @@ Solutions :
 * Learn from more resources i.e.Youtube Videos, JavaFX Tutorial from reliable websites.
 
 ## Demonstration Video
-
-[Link to demonstration video 1](https://drive.google.com/file/d/15IuSPT444TBpgt8lOPA90TszYkYBAmyk/view?usp=sharing)
-
-[Link to demonstration video 2](https://drive.google.com/file/d/1p8y08W_Zlmby9d9QNTXIByMSPmx-eQ1B/view?usp=sharing)
