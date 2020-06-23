@@ -47,14 +47,14 @@ Week 14 - Submission of project.
 
 A'qilah, Amirah 
 
--Created GUI for print coordinates
--Integrated GUI with modified codes
+* Created GUI for print coordinates
+* Integrated GUI with modified codes
 
 
 Fatin Nabila, Fatin Qistina, Abdul Bari
 
--Implement restriction of the systems (Number of attempts and duration).
--Integrated GUI with modified codes
+* Implement restriction of the systems (Number of attempts and duration).
+* Integrated GUI with modified codes
 
 Notes : We discuss and code together simultaneously and one person commit the changes.
 
