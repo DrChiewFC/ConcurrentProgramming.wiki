@@ -82,21 +82,9 @@ Week 14-  Integrated with UI and converted into JAR file for submission.
 ## Program Design
 
 
-### Pseudocode for Game class (driver class)
+### Pseudocode for Game class 
 
-_Input number of points_
-
-_Input thread number_
-
-_While thread number > number of points_
-
-	Output warning
-
-	Input thread number
-
-_Endwhile_
-
-_Input duration for the program_
+_Read input from GUI class_
 
 _Declare new Points class_
 
@@ -106,13 +94,21 @@ _Declare new fixed thread pool_
 
 _Declare new Stopwatch class_
 
+_Declare int stopFlag_
+
 _Start stopwatch_
 
-_While timetaken <= m && i<t_
+_While timetaken <= m && stopFlag!=1_
 
 	Declare Thread class
 
 	Execute thread
+
+_for int j=0; j<t; j++_
+        
+        if attemptcounter.get(j)==20
+           stopFlag=1
+
 
 _Endwhile_	
 
@@ -120,17 +116,25 @@ _Print total time taken_
 
 _Execute shutdown thread_
 
+_Print attempt counts for thread_
 
 
 ### Pseudocode for Points Class
 
-_Create float arraylist for xPoint, yPoint and isTaken_
+_Create float arraylist for xPoint, yPoint, isTaken and attemptCounter_
 
-_Create int edge_
+_Create boolean haveThread_
 
-_Create new lock object_
+_Create constructor(int n, int t)_
 
-_Create constructor(s)_
+     Assign xPoint to new arraylist 
+     Assign yPoint to new arraylist 
+     Assign isTaken to new arraylist
+     For int i=0; i<n; i++
+         Add false to isTaken
+     Assign attemptCounter to new arraylist
+     For int i=0; i<n; i++
+         Add 0 to attemptCounter
 
 _Declare generateRandomPoints method with passed n variable_
 
@@ -219,35 +223,31 @@ _Declare class constructor_
 
 _Declare setPoints method_
 
+        Create threadName
+        If attemptCounter<20
 	Generate random index for point1 and point2
-	While point1 is taken && attempt1<20
-		Generate new random index for point1
-		Increase attempt1
-	Endwhile 
-	If attempt1 == 20
-		Set null to selectedPoint1  
-	Else 
-		Increase attempt1
-		Set xPoint and yPoint to selectedPoint1
-	Initialize exit1 to 1
-
-	While point2 is taken && attempt2<20
-		Generate new random index for point2
-		Increase attempt2
-	Endwhile 
-	If attempt2 == 20
-		Set null to selectedPoint2  
-	Else 
-		Increase attempt2
-		Set xPoint and yPoint to selectedPoint2
-	Initialize exit2 to 1
+	        If attemptCounter<20
+                   If point 1 ==0
+                      Set attempCounter to index+1
+                   Else
+                     Set xPoint and yPoint to selectedPoint1
+                   Initialize exit1 to 1
+                   
+                   If point 2 ==0
+                      Set attempCounter to index+1
+                   Else
+                     Set xPoint and yPoint to selectedPoint2
+                   Initialize exit2 to 1	
+		
+	Else
+            Initialize exit1 and exit2 to 1
 
 _Declare run method_
 
-	While exit1 and 2 == 0
+	While exit1 and 2 == 0 and attemptCounter <20
 		Call setPoints method
-		Print thread name, selectedPoint1 for coordinate 1, selectedPoint2 for coordinate 2,
-		number of attempt 1 and 2
+		Print thread name, selectedPoint1 for coordinate 1, selectedPoint2 for coordinate 2
+		
 
 
 
