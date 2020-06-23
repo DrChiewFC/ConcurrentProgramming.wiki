@@ -75,9 +75,9 @@ Week 11 - Revised and modified the code from 1st Interim Assessment by implement
 Week 12 - Modified the code from 1st Interim Assessment to meet the assignment requirements and tried to integrate with 
           UI.
 
-Week 13-  Modified the code to fulfill the system restrictions .
+Week 13 - Modified the code to fulfill the system restrictions .
 
-Week 14-  Integrated with UI and converted into JAR file for submission.
+Week 14 - Integrated with UI and converted into JAR file for submission.
 
 ## Program Design
 
