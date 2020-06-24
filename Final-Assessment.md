@@ -62,7 +62,7 @@ Notes : We discuss and code together simultaneously and one person commit the ch
 
 Programming Language : Java
 
-GUI : JavaFX
+GUI : Java Swing
 
 Collaboration tool : Github
 
