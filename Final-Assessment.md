@@ -84,7 +84,7 @@ Week 14 - Integrated with UI and converted into JAR file for submission.
 
 ### Pseudocode for Game class 
 
-_Read input from GUI class_
+_Read input from UI _
 
 _Declare new Points class_
 
@@ -164,7 +164,7 @@ _Declare synchronized getxpoint method with passed index variable_
 
 
 
-### Pseudocode CreateThread class
+### Pseudocode for CreateThread class
 
 _Implements Runnable in CreateThread class_
 
@@ -280,6 +280,6 @@ Issue :
 
 Solutions : 
 * Finding resources on GUI development using Java
-* Learn from more resources i.e.Youtube Videos, JavaFX Tutorial from reliable websites.
+* Learn from more resources i.e.Youtube Videos, Java Swing Tutorial from reliable websites.
 
-## Demonstration Video
+## Video
